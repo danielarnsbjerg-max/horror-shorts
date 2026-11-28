@@ -19,7 +19,7 @@ python -m engine.render series/the-317-knock/ep01/episode.py out/preview.png --p
 Output: 1080x1920, 30 fps, H.264/AAC.
 
 ## Style rules
-- EVERY part opens with an "Imagine…" hook line (part 1: "Imagine you…", later parts: "Imagine you just…" recap of the winning choice).
+- ONLY part 1 opens with "Imagine you…". Parts 2–7 open with the vote result so it is obvious it is a continuation: "Most of you said *LOCK IT*. So you lock the door…" (no votes: "Nobody chose… so you stay."). The cold-open title card also says "PART n".
 - Second person throughout, short sentences, a new caption every ~1 s.
 - Captions: Inter Black, uppercase, 2–3 words, key words in yellow.
 - HUD: ● PART n/7 + location tag + live clock counting toward the event time.
