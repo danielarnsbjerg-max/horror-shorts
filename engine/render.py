@@ -379,6 +379,11 @@ def draw_card(card, lt, u, ring=0.0):
         ImageDraw.Draw(g).multiline_text((540, card.get("y", 1250)), card["text"], font=f, fill=(*col, 220), anchor="mm", align="center")
         im.alpha_composite(g.filter(ImageFilter.GaussianBlur(20)))
         d.multiline_text((540, card.get("y", 1250)), card["text"], font=f, fill=(255, 255, 255, 255), anchor="mm", align="center", stroke_width=9, stroke_fill=(0, 0, 0, 255))
+        if card.get("kicker"):  # e.g. "PART 3" above the title, in the accent colour
+            bb = d.multiline_textbbox((540, card.get("y", 1250)), card["text"], font=f, anchor="mm", align="center")
+            ky = bb[1] - 70
+            d.rounded_rectangle([540 - 170, ky - 46, 540 + 170, ky + 46], 18, fill=(*YELLOW, 255))
+            d.text((540, ky), card["kicker"], font=font(FONT_BLACK, 66), fill=(255, 255, 255, 255), anchor="mm")
     elif card["type"] == "display":
         d.rounded_rectangle([290, 640, 790, 960], 30, fill=(8, 6, 6, int(al * 0.92)), outline=(60, 60, 64, al), width=8)
         flick = 1.0 if (int(lt * 12) % 9) else 0.35

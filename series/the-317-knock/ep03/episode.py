@@ -1,0 +1,41 @@
+"""The 3:17 Knock - Part 3/7. No votes - you stay in the light. Arc: the neighbour on floor 3."""
+BG = "../assets/bg/"
+NOTE = ["I hear it too.", "3:17. Every night.", "Come down tonight.", "- Floor 3"]
+EPISODE = {
+    "part": 3, "parts": 7, "tag": "FLOOR 3",
+    "clock_target": "03:17:00", "vo_dir": "vo",
+    "countdown": {"before": "IT ARRIVES IN", "after": "IT LEAVES IN", "after_secs": 17 * 60},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "neighbour": {"bg": BG + "neighbour_door.png", "cam": {"zoom": (1.2, 1.5), "x": 0.62, "y": 0.4}},
+        "hall": {"bg": BG + "doppel_hall.png", "cam": {"zoom": (1.0, 1.2), "x": 0.68}},
+        "frontdoor": {"bg": BG + "frontdoor.png", "cam": {"zoom": (1.05, 1.2), "x": 0.46}},
+        "room": {"bg": BG + "neighbour_room.png", "cam": {"zoom": (1.0, 1.25), "x": 0.48, "y": 0.45}},
+        "corridor": {"bg": BG + "corridor.png", "cam": {"zoom": (1.0, 1.25), "x": 0.5}, "flicker": True},
+    },
+    "beats": [
+        {"scene": "neighbour", "silent": 1.3, "sting": True, "light": 1.5, "cam": {"zoom": (1.8, 2.2), "x": 0.63, "y": 0.4},
+         "card": {"type": "title", "text": "SHE HEARS\nIT TOO.", "size": 120, "y": 1420, "kicker": "PART 3"}},
+        {"scene": "hall", "vo": "00", "text": "*Nobody* chose... so you stay under the *light*.",
+         "char": {"x": 470, "feet": 1730, "s": 1.75, "view": "back", "turn": 0.0, "tremble": 0.3}},
+        {"scene": "hall", "vo": "01", "text": "The bulb flickers... but it *holds*. Until the clock hits *three* *thirty-four*.", "flicker": True,
+         "char": {"x": 470, "feet": 1730, "s": 1.75, "view": "back", "turn": (0.0, 0.6), "tremble": 0.4}},
+        {"scene": "frontdoor", "vo": "02", "text": "In the morning, there's a *note* under your door.",
+         "card": {"type": "note", "title": "UNDER YOUR DOOR", "lines": NOTE, "show": (1, 4)}},
+        {"scene": "neighbour", "vo": "03", "text": "It's from the old woman on the *third* *floor*.", "light": 1.3, "pad": 0.5},
+        {"scene": "room", "vo": "04", "text": "That night, you sit in her apartment. Every single *lamp* is *on*.",
+         "char": {"x": 330, "feet": 1700, "s": 1.6, "expr": "scared"}},
+        {"scene": "room", "vo": "05", "text": "\"It has knocked on my door for *forty* *years*.\"", "whisper": True, "pad": 0.7,
+         "cam": {"zoom": (1.5, 2.0), "x": 0.49, "y": 0.42}},
+        {"scene": "corridor", "knock": 3, "clock_hit": True},
+        {"scene": "corridor", "vo": "06", "text": "Then the knock comes. Not at *her* door... at *yours*. *Upstairs*.", "heartbeat": True},
+        {"scene": "room", "vo": "07", "text": "And from your apartment... your *own* *voice* calls *her* *name*.", "sting": True, "heartbeat": True, "pad": 0.6,
+         "char": {"x": 330, "feet": 1700, "s": 1.6, "expr": "terrified", "tremble": 0.5}},
+        {"scene": "room", "vo": "08", "text": "\"Don't *answer*. It's learning my *name*.\"", "whisper": True, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (1.8, 2.3), "x": 0.49, "y": 0.42}},
+        {"scene": "corridor", "vo": "09", "text": "So what do you do?", "choice": True, "hold": 2.8, "cam": {"zoom": (1.0, 1.08), "x": 0.5}},
+    ],
+    "choice": {"question": "STAY WITH HER,\nOR GO UPSTAIRS?", "a": "STAY", "b": "UPSTAIRS", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}

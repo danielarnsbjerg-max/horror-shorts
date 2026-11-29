@@ -6,7 +6,7 @@
   "url": "https://www.instagram.com/reel/DgJ5UjeBpqj/",
   "score": 54,
   "x_normal": 18.0,
-  "age_h": 74,
+  "age_h": 98,
   "verdict": "hit"
  },
  "the-last-train-part1": {
@@ -16,7 +16,7 @@
   "url": "https://www.instagram.com/reel/DgLP2rmJnP-/",
   "score": 1,
   "x_normal": 0.33,
-  "age_h": 62,
+  "age_h": 86,
   "verdict": "flop"
  },
  "babysitter-rules-part1": {
@@ -26,7 +26,7 @@
   "url": "https://www.instagram.com/reel/DgLV2BYhTAW/",
   "score": 45,
   "x_normal": 15.0,
-  "age_h": 61,
+  "age_h": 85,
   "verdict": "hit"
  },
  "the-317-knock-part2": {
@@ -36,16 +36,36 @@
   "url": "https://www.instagram.com/reel/DgN6iN7Couz/",
   "score": 3,
   "x_normal": 1.0,
-  "age_h": 37,
-  "verdict": "too_new"
+  "age_h": 61,
+  "verdict": "normal"
  },
  "floor-13-and-a-half-part1": {
-  "likes": 3,
+  "likes": 4,
   "comments": 0,
   "posted": "2026-11-27T19:59:12+0000",
   "url": "https://www.instagram.com/reel/DgQfE1Zhp4B/",
-  "score": 3,
-  "x_normal": 1.0,
+  "score": 4,
+  "x_normal": 1.33,
+  "age_h": 37,
+  "verdict": "too_new"
+ },
+ "babysitter-rules-part2": {
+  "likes": 1,
+  "comments": 0,
+  "posted": "2026-11-28T16:59:43+0000",
+  "url": "https://www.instagram.com/reel/DgSvU2MpGJK/",
+  "score": 1,
+  "x_normal": 0.33,
+  "age_h": 16,
+  "verdict": "too_new"
+ },
+ "the-last-train-part2": {
+  "likes": 1,
+  "comments": 0,
+  "posted": "2026-11-28T19:59:38+0000",
+  "url": "https://www.instagram.com/reel/DgTD6r5CUaX/",
+  "score": 1,
+  "x_normal": 0.33,
   "age_h": 13,
   "verdict": "too_new"
  }
