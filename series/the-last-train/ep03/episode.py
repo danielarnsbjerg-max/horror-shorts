@@ -1,0 +1,36 @@
+"""The Last Train - Part 3/7. No votes - the doors close. Arc: a passenger who looks like you."""
+BG = "../assets/bg/"
+EPISODE = {
+    "part": 3, "parts": 7, "tag": "STATION ???",
+    "clock_target": "01:41:00", "vo_dir": "vo",
+    "countdown": {"before": "NEXT STOP IN", "after": "DOORS CLOSE IN", "after_secs": 30},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "seat": {"bg": BG + "double_seat.png", "cam": {"zoom": (1.0, 1.2), "x": 0.55, "y": 0.4}, "flicker": True},
+        "double": {"bg": BG + "platform_double.png", "cam": {"zoom": (1.0, 1.3), "x": 0.5, "y": 0.55}},
+        "train": {"bg": BG + "train_empty.png", "cam": {"zoom": (1.0, 1.15), "x": 0.5}, "flicker": True},
+        "doors": {"bg": BG + "double_doors.png", "cam": {"zoom": (1.0, 1.2), "x": 0.5, "y": 0.45}},
+    },
+    "beats": [
+        {"scene": "seat", "silent": 1.3, "sting": True, "light": 1.4, "cam": {"zoom": (1.9, 2.3), "x": 0.55, "y": 0.24},
+         "card": {"type": "title", "text": "SAME FACE.", "size": 130, "y": 1420, "kicker": "PART 3"}},
+        {"scene": "double", "vo": "00", "text": "*Nobody* chose... and the doors close *without* you.", "cam": {"zoom": (1.4, 1.0), "x": 0.5, "y": 0.5},
+         "char": {"x": 540, "feet": 1730, "s": 1.75, "view": "back", "turn": 0.0}},
+        {"scene": "train", "vo": "01", "text": "When you turn back to your seat... someone is sitting right *across* from you.",
+         "char": {"x": 540, "feet": 1700, "s": 1.7, "view": "back", "turn": (0.0, 0.0), "tremble": 0.2}},
+        {"scene": "seat", "vo": "02", "text": "Same *hoodie*. Same *shoes*. Same *face*.", "heartbeat": True,
+         "cam": {"zoom": (1.0, 1.6), "x": 0.55, "y": (0.55, 0.3)}},
+        {"scene": "seat", "vo": "03", "text": "It *smiles*. You don't.", "sting": True, "pad": 0.6, "cam": {"zoom": (1.8, 2.2), "x": 0.55, "y": 0.24}},
+        {"scene": "seat", "vo": "04", "text": "\"I'll take *your* stop. You take *mine*.\"", "whisper": True, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (2.2, 2.6), "x": 0.55, "y": 0.24}},
+        {"scene": "doors", "knock": 2, "clock_hit": True},
+        {"scene": "doors", "vo": "05", "text": "The train stops. Outside... it's your *home* station.", "cam": {"zoom": (1.0, 1.15), "x": 0.62, "y": 0.5}},
+        {"scene": "doors", "vo": "06", "text": "It stands up... and walks to the *doors*.", "cam": {"zoom": (1.1, 1.3), "x": 0.48, "y": 0.45}},
+        {"scene": "doors", "vo": "07", "text": "If it gets off... it goes *home*. As *you*.", "sting": True, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (1.7, 2.2), "x": 0.49, "y": 0.22}},
+        {"scene": "doors", "vo": "08", "text": "So what do you do?", "choice": True, "hold": 2.8, "cam": {"zoom": (1.0, 1.08), "x": 0.48, "y": 0.5}},
+    ],
+    "choice": {"question": "STOP IT,\nOR LET IT GO?", "a": "STOP IT", "b": "LET GO", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}
