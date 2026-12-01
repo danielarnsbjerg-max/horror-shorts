@@ -6,7 +6,7 @@
   "url": "https://www.instagram.com/reel/DgJ5UjeBpqj/",
   "score": 54,
   "x_normal": 13.5,
-  "age_h": 122,
+  "age_h": 146,
   "verdict": "hit"
  },
  "the-last-train-part1": {
@@ -16,7 +16,7 @@
   "url": "https://www.instagram.com/reel/DgLP2rmJnP-/",
   "score": 1,
   "x_normal": 0.25,
-  "age_h": 110,
+  "age_h": 134,
   "verdict": "flop"
  },
  "babysitter-rules-part1": {
@@ -26,7 +26,7 @@
   "url": "https://www.instagram.com/reel/DgLV2BYhTAW/",
   "score": 45,
   "x_normal": 11.25,
-  "age_h": 109,
+  "age_h": 133,
   "verdict": "hit"
  },
  "the-317-knock-part2": {
@@ -36,7 +36,7 @@
   "url": "https://www.instagram.com/reel/DgN6iN7Couz/",
   "score": 3,
   "x_normal": 0.75,
-  "age_h": 85,
+  "age_h": 109,
   "verdict": "normal"
  },
  "floor-13-and-a-half-part1": {
@@ -46,7 +46,7 @@
   "url": "https://www.instagram.com/reel/DgQfE1Zhp4B/",
   "score": 4,
   "x_normal": 1.0,
-  "age_h": 61,
+  "age_h": 85,
   "verdict": "normal"
  },
  "babysitter-rules-part2": {
@@ -56,8 +56,8 @@
   "url": "https://www.instagram.com/reel/DgSvU2MpGJK/",
   "score": 1,
   "x_normal": 0.25,
-  "age_h": 40,
-  "verdict": "too_new"
+  "age_h": 64,
+  "verdict": "flop"
  },
  "the-last-train-part2": {
   "likes": 1,
@@ -66,26 +66,46 @@
   "url": "https://www.instagram.com/reel/DgTD6r5CUaX/",
   "score": 1,
   "x_normal": 0.25,
-  "age_h": 37,
-  "verdict": "too_new"
+  "age_h": 61,
+  "verdict": "flop"
  },
  "the-317-knock-part3": {
   "likes": 3,
-  "comments": 1,
+  "comments": 2,
   "posted": "2026-11-29T17:00:17+0000",
   "url": "https://www.instagram.com/reel/DgVUJzquP87/",
-  "score": 6,
-  "x_normal": 1.5,
-  "age_h": 16,
+  "score": 9,
+  "x_normal": 2.25,
+  "age_h": 40,
   "verdict": "too_new"
  },
  "floor-13-and-a-half-part2": {
-  "likes": 11,
-  "comments": 1,
+  "likes": 13,
+  "comments": 2,
   "posted": "2026-11-29T20:00:04+0000",
   "url": "https://www.instagram.com/reel/DgVouZLg895/",
-  "score": 14,
-  "x_normal": 3.5,
+  "score": 19,
+  "x_normal": 4.75,
+  "age_h": 37,
+  "verdict": "too_new"
+ },
+ "babysitter-rules-part3": {
+  "likes": 4,
+  "comments": 2,
+  "posted": "2026-11-30T17:00:10+0000",
+  "url": "https://www.instagram.com/reel/DgX496yszeq/",
+  "score": 10,
+  "x_normal": 2.5,
+  "age_h": 16,
+  "verdict": "too_new"
+ },
+ "the-last-train-part3": {
+  "likes": 1,
+  "comments": 0,
+  "posted": "2026-11-30T19:59:51+0000",
+  "url": "https://www.instagram.com/reel/DgYNhqghP0I/",
+  "score": 1,
+  "x_normal": 0.25,
   "age_h": 13,
   "verdict": "too_new"
  }

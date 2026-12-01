@@ -1,0 +1,35 @@
+"""The 3:17 Knock - Part 4/7. Audience said STAY. Arc: the landlord knew."""
+BG = "../assets/bg/"
+EPISODE = {
+    "part": 4, "parts": 7, "tag": "FLOOR 3",
+    "clock_target": "03:34:00", "vo_dir": "vo",
+    "countdown": {"before": "IT LEAVES IN", "after": "NEXT KNOCK IN", "after_secs": 23 * 3600 + 43 * 60},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "landlord": {"bg": BG + "landlord.png", "cam": {"zoom": (1.0, 1.25), "x": 0.4, "y": 0.35}},
+        "room": {"bg": BG + "neighbour_room.png", "cam": {"zoom": (1.0, 1.25), "x": 0.48, "y": 0.45}},
+        "corridor": {"bg": BG + "corridor.png", "cam": {"zoom": (1.0, 1.25), "x": 0.5}, "flicker": True},
+        "exterior": {"bg": BG + "exterior.png", "cam": {"zoom": (1.0, 1.2), "x": 0.5}},
+    },
+    "beats": [
+        {"scene": "landlord", "silent": 1.3, "sting": True, "light": 1.5, "cam": {"zoom": (1.9, 2.3), "x": 0.39, "y": 0.16},
+         "card": {"type": "title", "text": "HE KNEW.", "size": 140, "y": 1420, "kicker": "PART 4"}},
+        {"scene": "room", "vo": "00", "text": "Most of you said *STAY*. So you stay with her... and you don't *answer*.",
+         "char": {"x": 330, "feet": 1700, "s": 1.6, "expr": "scared", "tremble": 0.3}},
+        {"scene": "corridor", "light": 1.7, "vo": "01", "text": "Your own *voice* keeps calling her name. For *seventeen* minutes.", "heartbeat": True, "flicker": "hard"},
+        {"scene": "corridor", "light": 1.7, "vo": "02", "text": "At *three* *thirty-four*... it *stops*.", "clock_hit": True, "pad": 0.8},
+        {"scene": "room", "vo": "03", "text": "Then she tells you the *truth*. Your apartment stood *empty* for forty years.",
+         "cam": {"zoom": (1.4, 1.9), "x": 0.49, "y": 0.42}},
+        {"scene": "exterior", "vo": "04", "text": "Every tenant before you *left* in the *first* *week*."},
+        {"scene": "landlord", "vo": "05", "text": "And the *landlord* told every single one of them the *same* thing.",
+         "cam": {"zoom": (1.0, 1.3), "x": (0.6, 0.4), "y": 0.35}},
+        {"scene": "landlord", "vo": "06", "text": "\"Leave a *light* on. It doesn't like the *light*.\"", "whisper": True, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (1.6, 2.1), "x": 0.39, "y": 0.18}},
+        {"scene": "landlord", "vo": "07", "text": "He *knew*. And he rented it to you *anyway*.", "sting": True, "pad": 0.7,
+         "cam": {"zoom": (1.4, 1.8), "x": 0.66, "y": 0.3}},
+        {"scene": "corridor", "light": 1.5, "vo": "08", "text": "So what do you do?", "choice": True, "hold": 2.8, "cam": {"zoom": (1.0, 1.08), "x": 0.5}},
+    ],
+    "choice": {"question": "FIND THE LANDLORD,\nOR MOVE OUT TONIGHT?", "a": "LANDLORD", "b": "LEAVE", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}
