@@ -1,0 +1,38 @@
+"""The Last Train - Part 4/7. No votes - the double gets off. Arc: the conductor."""
+BG = "../assets/bg/"
+EPISODE = {
+    "part": 4, "parts": 7, "tag": "STATION ???",
+    "clock_target": "01:52:00", "vo_dir": "vo",
+    "countdown": {"before": "NEXT STOP IN", "after": "DOORS CLOSE IN", "after_secs": 30},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "conductor": {"bg": BG + "conductor.png", "cam": {"zoom": (1.0, 1.2), "x": 0.46, "y": 0.4}, "flicker": True},
+        "doors": {"bg": BG + "double_doors.png", "cam": {"zoom": (1.0, 1.2), "x": 0.5, "y": 0.45}},
+        "train": {"bg": BG + "train_empty.png", "cam": {"zoom": (1.0, 1.15), "x": 0.5}, "flicker": True},
+        "window": {"bg": BG + "window.png", "cam": {"zoom": (1.0, 1.4), "x": 0.58, "y": 0.5}},
+    },
+    "beats": [
+        {"scene": "conductor", "silent": 1.3, "sting": True, "light": 1.4, "cam": {"zoom": (1.8, 2.2), "x": 0.48, "y": 0.12},
+         "card": {"type": "title", "text": "TICKET,\nPLEASE.", "size": 125, "y": 1420, "kicker": "PART 4"}},
+        {"scene": "doors", "vo": "00", "text": "*Nobody* chose... so it walks out. Into your *home*. As *you*.", "cam": {"zoom": (1.3, 1.0), "x": 0.48, "y": 0.4}},
+        {"scene": "window", "vo": "01", "text": "The doors close. And the train pulls away... with *you* still on it.", "light": 1.3,
+         "char": {"x": 540, "feet": 1730, "s": 1.75, "view": "back", "turn": 0.0, "tremble": 0.3}},
+        {"scene": "train", "vo": "02", "text": "Then a *lantern* swings at the end of the carriage.", "heartbeat": True,
+         "cam": {"zoom": (1.0, 1.6), "x": 0.5, "y": 0.45}},
+        {"scene": "conductor", "vo": "03", "text": "The *conductor*. No *face*. Just a cap... and a ticket *punch*.", "heartbeat": True,
+         "cam": {"zoom": (1.0, 1.5), "x": 0.48, "y": (0.5, 0.15)}},
+        {"scene": "conductor", "vo": "04", "text": "\"*Ticket*, please.\"", "whisper": True, "pad": 0.8, "cam": {"zoom": (1.8, 2.1), "x": 0.48, "y": 0.12}},
+        {"scene": "train", "knock": 2, "clock_hit": True,
+         "char": {"x": 540, "feet": 1700, "s": 1.7, "expr": "terrified", "tremble": 0.5}},
+        {"scene": "train", "vo": "05", "text": "You don't have one. Your stop was *taken*.",
+         "char": {"x": 540, "feet": 1700, "s": 1.7, "expr": "terrified", "tremble": 0.5}},
+        {"scene": "conductor", "vo": "06", "text": "\"No ticket... then you pay with your *name*.\"", "whisper": True, "sting": True, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (1.4, 1.8), "x": 0.38, "y": 0.3}},
+        {"scene": "doors", "vo": "07", "text": "The train speeds *up*. And behind you... the doors slide *open*.", "flicker": "hard", "heartbeat": True,
+         "cam": {"zoom": (1.0, 1.3), "x": 0.62, "y": 0.5}},
+        {"scene": "doors", "vo": "08", "text": "So what do you do?", "choice": True, "hold": 2.8, "cam": {"zoom": (1.0, 1.08), "x": 0.62, "y": 0.5}},
+    ],
+    "choice": {"question": "PAY WITH YOUR NAME,\nOR JUMP?", "a": "PAY", "b": "JUMP", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}

@@ -1,0 +1,40 @@
+"""Babysitter Rules - Part 4/7. Audience said KEEP OUT. Rule 8 revealed."""
+BG = "../assets/bg/"
+RULES = ["6. If we come home early, don't let us in.", "7. Count the kids every hour. It's always two.",
+         "8. If you ever see us inside the house... RUN."]
+EPISODE = {
+    "part": 4, "parts": 7, "tag": "HOUSE RULES",
+    "clock_target": "01:20:00", "vo_dir": "vo",
+    "countdown": {"label": "PARENTS HOME IN", "start": 49 * 60 + 40},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "inside": {"bg": BG + "parents_inside.png", "cam": {"zoom": (1.0, 1.25), "x": 0.53, "y": 0.4}},
+        "front": {"bg": BG + "parents_door.png", "cam": {"zoom": (1.0, 1.2), "x": 0.51, "y": 0.4}},
+        "kitchen": {"bg": BG + "kitchen.png", "cam": {"zoom": (1.0, 1.12), "x": 0.42}},
+        "door": {"bg": BG + "basement_door.png", "cam": {"zoom": (1.2, 1.6), "x": 0.62, "y": 0.5}, "flicker": True},
+        "kids": {"bg": BG + "kids_two.png", "cam": {"zoom": (1.0, 1.2), "x": 0.5, "y": 0.42}},
+    },
+    "beats": [
+        {"scene": "inside", "silent": 1.3, "sting": True, "light": 1.5, "cam": {"zoom": (1.35, 1.6), "x": 0.53, "y": 0.12},
+         "card": {"type": "title", "text": "THEY'RE\nINSIDE.", "size": 125, "y": 1420, "kicker": "PART 4"}},
+        {"scene": "front", "vo": "00", "text": "Most of you said *KEEP* *OUT*. So you keep the door *locked*.", "light": 1.3,
+         "char": {"x": 540, "feet": 1730, "s": 1.75, "view": "back", "turn": 0.0, "tremble": 0.3}},
+        {"scene": "front", "vo": "01", "text": "The shapes at the glass stop *moving*. Then... they're *gone*.", "light": 1.3, "pad": 0.6,
+         "cam": {"zoom": (1.2, 1.5), "x": 0.51, "y": 0.35}},
+        {"scene": "kitchen", "vo": "02", "text": "You turn the list over. There's *one* *more* rule. On the *back*.",
+         "card": {"type": "note", "lines": RULES, "show": (1, 3)}},
+        {"scene": "kitchen", "vo": "03", "text": "Rule *eight*. If you ever see us *inside* the house... *run*.", "sting": True, "pad": 0.6,
+         "card": {"type": "note", "lines": RULES, "hl": 2}},
+        {"scene": "door", "knock": 2, "clock_hit": True, "light": 1.5},
+        {"scene": "door", "vo": "04", "text": "Then you hear the basement door *unlock*. Two turns of the *key*.", "light": 1.5, "heartbeat": True},
+        {"scene": "inside", "vo": "05", "text": "Footsteps on the stairs. *Slow*. *Two* people.", "light": 1.3, "heartbeat": True,
+         "cam": {"zoom": (1.0, 1.3), "x": 0.53, "y": 0.45}},
+        {"scene": "inside", "vo": "06", "text": "\"Sweetie... we found *another* *way* *in*.\"", "whisper": True, "light": 1.4, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (1.6, 2.1), "x": 0.5, "y": 0.18}},
+        {"scene": "kids", "vo": "07", "text": "And the *kids* are still *upstairs*.", "sting": True, "pad": 0.7, "cam": {"zoom": (1.2, 1.5), "x": 0.66, "y": 0.35}},
+        {"scene": "inside", "vo": "08", "text": "So what do you do?", "choice": True, "hold": 2.8, "light": 1.3, "cam": {"zoom": (1.0, 1.08), "x": 0.53, "y": 0.45}},
+    ],
+    "choice": {"question": "RUN OUTSIDE,\nOR HIDE WITH THE KIDS?", "a": "RUN", "b": "HIDE", "a_at": 0.4, "b_at": 0.85},
+    "tail": 0.6,
+}
