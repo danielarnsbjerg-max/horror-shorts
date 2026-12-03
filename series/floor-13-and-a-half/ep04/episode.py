@@ -1,0 +1,35 @@
+"""Floor 13 1/2 - Part 4/7. No votes. Arc: the other guests."""
+BG = "../assets/bg/"
+EPISODE = {
+    "part": 4, "parts": 7, "tag": "FLOOR 13½",
+    "clock_target": "00:19:00", "vo_dir": "vo",
+    "countdown": {"label": "OXYGEN", "percent": 46, "rate": 0.3},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "guests": {"bg": BG + "guests.png", "cam": {"zoom": (1.0, 1.2), "x": 0.5, "y": 0.45}},
+        "room": {"bg": BG + "hotel_room.png", "cam": {"zoom": (1.0, 1.15), "x": 0.45, "y": 0.5}},
+        "wardrobe": {"bg": BG + "wardrobe.png", "cam": {"zoom": (1.0, 1.2), "x": 0.6, "y": 0.4}},
+    },
+    "beats": [
+        {"scene": "guests", "silent": 1.3, "sting": True, "light": 1.3, "cam": {"zoom": (1.5, 1.8), "x": 0.88, "y": 0.3},
+         "card": {"type": "title", "text": "CHECK OUT\nWITH US.", "size": 120, "y": 1420, "kicker": "PART 4"}},
+        {"scene": "room", "vo": "00", "text": "*Nobody* chose... so you do *nothing*. And both sounds *stop*.",
+         "char": {"x": 560, "feet": 1700, "s": 1.7, "expr": "scared", "tremble": 0.3}},
+        {"scene": "room", "vo": "01", "text": "Then the door *creaks* open. On its *own*.", "pad": 0.6,
+         "char": {"x": 560, "feet": 1700, "s": 1.7, "view": "back", "turn": (0.0, 1.0), "expr": "terrified"}},
+        {"scene": "guests", "knock": 2, "clock_hit": True},
+        {"scene": "guests", "vo": "02", "text": "In *every* doorway down the hallway... *someone* is *standing*.", "heartbeat": True,
+         "cam": {"zoom": (1.0, 1.3), "x": (0.15, 0.85), "y": 0.4}},
+        {"scene": "guests", "vo": "03", "text": "The other *guests*. Every name from the guest *book*.", "cam": {"zoom": (1.3, 1.6), "x": 0.12, "y": 0.35}},
+        {"scene": "guests", "vo": "04", "text": "\"You're the *last* one. *Check* *out* with us.\"", "whisper": True, "sting": True, "heartbeat": True, "pad": 0.8,
+         "cam": {"zoom": (1.6, 2.0), "x": 0.88, "y": 0.28}},
+        {"scene": "guests", "vo": "05", "text": "And at the very end of the hall... one door is *glowing*. A *stairwell*.",
+         "cam": {"zoom": (1.2, 2.0), "x": 0.5, "y": 0.62}},
+        {"scene": "guests", "vo": "06", "text": "Your oxygen is at *forty* *percent*.", "heartbeat": True, "pad": 0.6,
+         "char": {"x": 540, "feet": 1730, "s": 1.75, "view": "back", "turn": 0.0, "tremble": 0.4}},
+        {"scene": "guests", "vo": "07", "text": "So what do you do?", "choice": True, "hold": 2.8, "cam": {"zoom": (1.0, 1.08), "x": 0.5, "y": 0.5}},
+    ],
+    "choice": {"question": "JOIN THEM,\nOR RUN FOR THE STAIRS?", "a": "JOIN", "b": "STAIRS", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}

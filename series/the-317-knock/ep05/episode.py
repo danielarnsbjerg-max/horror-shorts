@@ -1,0 +1,36 @@
+"""The 3:17 Knock - Part 5/7. No votes - you go home and survive the 17 minutes."""
+BG = "../assets/bg/"
+EPISODE = {
+    "part": 5, "parts": 7, "tag": "FLOOR 4",
+    "clock_target": "03:17:00", "vo_dir": "vo",
+    "countdown": {"before": "IT ARRIVES IN", "after": "IT LEAVES IN", "after_secs": 17 * 60},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "beam": {"bg": BG + "flashlight.png", "cam": {"zoom": (1.0, 1.25), "x": 0.52, "y": 0.4}},
+        "bedroom": {"bg": BG + "bedroom.png", "cam": {"zoom": (1.0, 1.15), "x": 0.55}},
+        "frontdoor": {"bg": BG + "frontdoor.png", "cam": {"zoom": (1.05, 1.2), "x": 0.46}},
+        "breaker": {"bg": BG + "breaker.png", "cam": {"zoom": (1.0, 1.3), "x": 0.45, "y": 0.35}},
+    },
+    "beats": [
+        {"scene": "beam", "silent": 1.3, "sting": True, "light": 1.8, "cam": {"zoom": (1.8, 2.3), "x": 0.52, "y": 0.26},
+         "card": {"type": "title", "text": "IT'S YOU.", "size": 140, "y": 1420, "kicker": "PART 5"}},
+        {"scene": "bedroom", "vo": "00", "text": "*Nobody* chose... so you go *home*. And you turn on every single *light*.", "light": 1.3,
+         "char": {"x": 540, "feet": 1690, "s": 1.7, "expr": "scared"}},
+        {"scene": "bedroom", "vo": "01", "text": "At *three* *sixteen*, you sit in the middle of the room. *Waiting*.", "light": 1.3, "pad": 0.6,
+         "char": {"x": 540, "feet": 1690, "s": 1.7, "expr": "scared", "tremble": 0.3}},
+        {"scene": "frontdoor", "knock": 3, "clock_hit": True},
+        {"scene": "breaker", "vo": "02", "text": "Then, down in the *basement*... someone pulls the *breaker*.", "sting": True,
+         "cam": {"zoom": (1.0, 1.4), "x": (0.6, 0.45), "y": 0.3}},
+        {"scene": "bedroom", "vo": "03", "text": "Every light in the building goes *out*.", "light": 0.3, "pad": 0.7},
+        {"scene": "beam", "vo": "04", "text": "You turn on your phone flashlight. *Twelve* *percent* battery.", "light": 1.5,
+         "cam": {"zoom": (1.0, 1.3), "x": 0.6, "y": 0.6}},
+        {"scene": "beam", "vo": "05", "text": "And at the end of the beam... *you're* already standing there. *Smiling*.", "light": 1.8, "heartbeat": True, "sting": True, "pad": 0.8,
+         "cam": {"zoom": (1.4, 2.1), "x": 0.52, "y": 0.28}},
+        {"scene": "beam", "vo": "06", "text": "*Seventeen* minutes. *Twelve* percent.", "light": 1.6, "heartbeat": True, "pad": 0.6,
+         "cam": {"zoom": (1.2, 1.3), "x": 0.52, "y": 0.35}},
+        {"scene": "beam", "vo": "07", "text": "So what do you do?", "choice": True, "hold": 2.8, "light": 1.6, "cam": {"zoom": (1.0, 1.08), "x": 0.52, "y": 0.4}},
+    ],
+    "choice": {"question": "HIDE IN THE BATHROOM,\nOR RUN FOR THE BREAKER?", "a": "HIDE", "b": "BREAKER", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}
