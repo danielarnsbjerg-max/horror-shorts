@@ -1,0 +1,35 @@
+"""The Last Train - Part 5/7. No votes - the conductor takes your name. Arc: the map."""
+BG = "../assets/bg/"
+EPISODE = {
+    "part": 5, "parts": 7, "tag": "STATION ???",
+    "clock_target": "02:03:00", "vo_dir": "vo",
+    "countdown": {"before": "NEXT STOP IN", "after": "DOORS CLOSE IN", "after_secs": 30},
+    "handle": "@midnightstories2255",
+    "grade": "accent",
+    "scenes": {
+        "crowd": {"bg": BG + "crowd.png", "cam": {"zoom": (1.0, 1.2), "x": 0.5, "y": 0.45}},
+        "conductor": {"bg": BG + "conductor.png", "cam": {"zoom": (1.0, 1.2), "x": 0.46, "y": 0.4}, "flicker": True},
+        "map": {"bg": BG + "line_map.png", "cam": {"zoom": (1.0, 1.3), "x": 0.7, "y": 0.4}, "flicker": True},
+        "train": {"bg": BG + "train_empty.png", "cam": {"zoom": (1.0, 1.15), "x": 0.5}, "flicker": True},
+    },
+    "beats": [
+        {"scene": "crowd", "silent": 1.3, "sting": True, "light": 1.3, "cam": {"zoom": (1.4, 1.7), "x": 0.5, "y": 0.42},
+         "card": {"type": "title", "text": "ALL OF\nTHEM ARE YOU.", "size": 115, "y": 1420, "kicker": "PART 5"}},
+        {"scene": "conductor", "vo": "00", "text": "*Nobody* chose... so the conductor punches your *hand* instead of a ticket.", "sting": True,
+         "cam": {"zoom": (1.2, 1.6), "x": 0.62, "y": 0.6}},
+        {"scene": "train", "vo": "01", "text": "And just like that... you can't remember your own *name*.", "pad": 0.6,
+         "char": {"x": 540, "feet": 1700, "s": 1.7, "expr": "terrified", "tremble": 0.4}},
+        {"scene": "map", "vo": "02", "text": "On the wall, there's a *map* of the line. Every station has a *name*.",
+         "cam": {"zoom": (1.0, 1.3), "x": (0.6, 0.8), "y": 0.35}},
+        {"scene": "map", "vo": "03", "text": "The last one is circled in *red*. It's the name you just *lost*.", "heartbeat": True, "pad": 0.6,
+         "cam": {"zoom": (1.6, 2.2), "x": 0.86, "y": 0.28}},
+        {"scene": "conductor", "vo": "04", "text": "\"*Final* *stop*. Everybody *off*.\"", "whisper": True, "pad": 0.8,
+         "cam": {"zoom": (1.8, 2.1), "x": 0.48, "y": 0.12}},
+        {"scene": "crowd", "knock": 2, "clock_hit": True},
+        {"scene": "crowd", "vo": "05", "text": "The doors open onto a platform full of people... and every single one of them is *you*.", "heartbeat": True, "sting": True, "pad": 0.8,
+         "cam": {"zoom": (1.0, 1.6), "x": 0.5, "y": 0.42}},
+        {"scene": "crowd", "vo": "06", "text": "So what do you do?", "choice": True, "hold": 2.8, "cam": {"zoom": (1.0, 1.08), "x": 0.5, "y": 0.45}},
+    ],
+    "choice": {"question": "GET OFF,\nOR STAY ON?", "a": "GET OFF", "b": "STAY", "a_at": 0.45, "b_at": 0.85},
+    "tail": 0.6,
+}
