@@ -3,3 +3,5 @@ out/
 __pycache__/
 *.pyc
 !posts/*.mp4
+tests/newformat/*/clips/
+tests/newformat/*.mp4
